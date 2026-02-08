@@ -1,0 +1,5 @@
+{
+  "name": "bKash Send Money Gateway",
+  "description": "A high-fidelity simulation of the bKash payment gateway flow, featuring real-time fee calculation, OTP verification, and an AI-powered transaction assistant.",
+  "requestFramePermissions": []
+}
